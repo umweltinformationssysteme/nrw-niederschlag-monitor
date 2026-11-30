@@ -3,7 +3,7 @@
 Stündlich aktualisierte Auswertung der **24h-Niederschlagssummen** aller Messstationen des
 [Hochwasserportals NRW](https://www.hochwasserportal.nrw/webpublic/index.html#/overview/Niederschlag).
 
-> Letzter Update: <!-- LAST_UPDATE --> _2026-11-29 16:52 UTC_
+> Letzter Update: <!-- LAST_UPDATE --> _2026-11-30 21:06 UTC_
 
 ---
 
@@ -12,16 +12,16 @@ Stündlich aktualisierte Auswertung der **24h-Niederschlagssummen** aller Messst
 <!-- TOP10_START -->
 | # | Station | Summe 24 h | Letzter Wert | Stufe |
 |---|---------|:----------:|:------------:|-------|
-| 1 | Winterberg-Züschen HB | **4.8 mm** | 2026-11-29 17:00 | ![> 2 mm](https://img.shields.io/badge/->_2_mm-47C774?style=flat-square) > 2 mm |
-| 2 | Aachen-Bildchen | **3.1 mm** | 2026-11-29 17:00 | ![> 2 mm](https://img.shields.io/badge/->_2_mm-47C774?style=flat-square) > 2 mm |
-| 3 | Langerwehe-Schlich | **2.5 mm** | 2026-11-29 17:00 | ![> 2 mm](https://img.shields.io/badge/->_2_mm-47C774?style=flat-square) > 2 mm |
-| 4 | Roetgen | **2.3 mm** | 2026-11-29 17:00 | ![> 2 mm](https://img.shields.io/badge/->_2_mm-47C774?style=flat-square) > 2 mm |
-| 5 | Merzenich KA | **2.1 mm** | 2026-11-29 17:00 | ![> 2 mm](https://img.shields.io/badge/->_2_mm-47C774?style=flat-square) > 2 mm |
-| 6 | Stolberg-Zweifall 2 | **2.0 mm** | 2026-11-29 17:00 | ![> 2 mm](https://img.shields.io/badge/->_2_mm-47C774?style=flat-square) > 2 mm |
-| 7 | Huertgenwald-Althubertshöhe | **2.0 mm** | 2026-11-29 17:00 | ![> 1 mm](https://img.shields.io/badge/->_1_mm-9CD433?style=flat-square) > 1 mm |
-| 8 | Langerwehe KA | **1.9 mm** | 2026-11-29 17:00 | ![> 1 mm](https://img.shields.io/badge/->_1_mm-9CD433?style=flat-square) > 1 mm |
-| 9 | Aachen-Kornelimünster RÜB | **1.9 mm** | 2026-11-29 17:00 | ![> 1 mm](https://img.shields.io/badge/->_1_mm-9CD433?style=flat-square) > 1 mm |
-| 10 | Aachen-Soers KA 2 | **1.9 mm** | 2026-11-29 17:00 | ![> 1 mm](https://img.shields.io/badge/->_1_mm-9CD433?style=flat-square) > 1 mm |
+| 1 | Winterberg-Züschen HB | **4.1 mm** | 2026-11-30 22:00 | ![> 2 mm](https://img.shields.io/badge/->_2_mm-47C774?style=flat-square) > 2 mm |
+| 2 | Lichtenau | **1.7 mm** | 2026-11-30 21:00 | ![> 1 mm](https://img.shields.io/badge/->_1_mm-9CD433?style=flat-square) > 1 mm |
+| 3 | Finnentrop-Rönkhausen 2 | **1.7 mm** | 2026-11-30 22:00 | ![> 1 mm](https://img.shields.io/badge/->_1_mm-9CD433?style=flat-square) > 1 mm |
+| 4 | Herscheid Oestertalsperre Ebbetal | **1.6 mm** | 2026-11-30 21:00 | ![> 1 mm](https://img.shields.io/badge/->_1_mm-9CD433?style=flat-square) > 1 mm |
+| 5 | Herscheid-Rärin | **1.6 mm** | 2026-11-30 22:00 | ![> 1 mm](https://img.shields.io/badge/->_1_mm-9CD433?style=flat-square) > 1 mm |
+| 6 | Gummersbach-Piene-Lieberhausen HB | **1.5 mm** | 2026-11-30 21:00 | ![> 1 mm](https://img.shields.io/badge/->_1_mm-9CD433?style=flat-square) > 1 mm |
+| 7 | Kleve-Warbeyen | **1.5 mm** | 2026-11-30 22:00 | ![> 1 mm](https://img.shields.io/badge/->_1_mm-9CD433?style=flat-square) > 1 mm |
+| 8 | Sundern-Röhrenspring HB | **1.5 mm** | 2026-11-30 22:00 | ![> 1 mm](https://img.shields.io/badge/->_1_mm-9CD433?style=flat-square) > 1 mm |
+| 9 | Driburg, Bad-Herste KA | **1.4 mm** | 2026-11-30 21:00 | ![> 1 mm](https://img.shields.io/badge/->_1_mm-9CD433?style=flat-square) > 1 mm |
+| 10 | Lichtenau-Kleinenberg | **1.4 mm** | 2026-11-30 21:00 | ![> 1 mm](https://img.shields.io/badge/->_1_mm-9CD433?style=flat-square) > 1 mm |
 <!-- TOP10_END -->
 
 ---
