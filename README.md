@@ -3,7 +3,7 @@
 Stündlich aktualisierte Auswertung der **24h-Niederschlagssummen** aller Messstationen des
 [Hochwasserportals NRW](https://www.hochwasserportal.nrw/webpublic/index.html#/overview/Niederschlag).
 
-> Letzter Update: <!-- LAST_UPDATE --> _2026-12-07 21:39 UTC_
+> Letzter Update: <!-- LAST_UPDATE --> _2026-12-08 20:12 UTC_
 
 ---
 
@@ -12,16 +12,16 @@ Stündlich aktualisierte Auswertung der **24h-Niederschlagssummen** aller Messst
 <!-- TOP10_START -->
 | # | Station | Summe 24 h | Letzter Wert | Stufe |
 |---|---------|:----------:|:------------:|-------|
-| 1 | Kalletal-Brosen HB | **0.5 mm** | 2026-12-07 22:00 | ![> 0,1 mm](https://img.shields.io/badge/->_0.1_mm-FDFB6E?style=flat-square) > 0,1 mm |
-| 2 | Kalletal-Varenholz-Stemmen KA | **0.5 mm** | 2026-12-07 22:00 | ![> 0,1 mm](https://img.shields.io/badge/->_0.1_mm-FDFB6E?style=flat-square) > 0,1 mm |
-| 3 | Kalletal-Niedermeien | **0.4 mm** | 2026-12-07 22:00 | ![> 0,1 mm](https://img.shields.io/badge/->_0.1_mm-FDFB6E?style=flat-square) > 0,1 mm |
-| 4 | Herscheid Oestertalsperre Ebbetal | **0.4 mm** | 2026-12-07 22:00 | ![> 0,1 mm](https://img.shields.io/badge/->_0.1_mm-FDFB6E?style=flat-square) > 0,1 mm |
-| 5 | Delbrück-Ostenland WW | **0.3 mm** | 2026-12-07 22:00 | ![> 0,1 mm](https://img.shields.io/badge/->_0.1_mm-FDFB6E?style=flat-square) > 0,1 mm |
-| 6 | Sundern-Meinkenbracht HB | **0.3 mm** | 2026-12-07 22:00 | ![> 0,1 mm](https://img.shields.io/badge/->_0.1_mm-FDFB6E?style=flat-square) > 0,1 mm |
-| 7 | Schmallenberg-Kirchrarbach HB | **0.3 mm** | 2026-12-07 22:00 | ![> 0,1 mm](https://img.shields.io/badge/->_0.1_mm-FDFB6E?style=flat-square) > 0,1 mm |
-| 8 | Eslohe-Cobbenrode | **0.3 mm** | 2026-12-07 22:00 | ![> 0,1 mm](https://img.shields.io/badge/->_0.1_mm-FDFB6E?style=flat-square) > 0,1 mm |
-| 9 | Porta Westfalica-Holzhausen RÜB | **0.3 mm** | 2026-12-07 22:00 | ![> 0,1 mm](https://img.shields.io/badge/->_0.1_mm-FDFB6E?style=flat-square) > 0,1 mm |
-| 10 | Oeynhausen, Bad KA | **0.3 mm** | 2026-12-07 22:00 | ![> 0,1 mm](https://img.shields.io/badge/->_0.1_mm-FDFB6E?style=flat-square) > 0,1 mm |
+| 1 | Schlangen-Oesterholz WW | **17.7 mm** | 2026-12-08 21:00 | ![> 15 mm](https://img.shields.io/badge/->_15_mm-0721F0?style=flat-square) > 15 mm |
+| 2 | Rinteln-Goldbeck HB | **15.2 mm** | 2026-12-08 21:00 | ![> 15 mm](https://img.shields.io/badge/->_15_mm-0721F0?style=flat-square) > 15 mm |
+| 3 | Augustdorf KA | **14.2 mm** | 2026-12-08 20:00 | ![> 10 mm](https://img.shields.io/badge/->_10_mm-229FDD?style=flat-square) > 10 mm |
+| 4 | Detmold KA | **13.6 mm** | 2026-12-08 21:00 | ![> 10 mm](https://img.shields.io/badge/->_10_mm-229FDD?style=flat-square) > 10 mm |
+| 5 | Porta Westfalica-Holzhausen RÜB | **13.5 mm** | 2026-12-08 21:00 | ![> 10 mm](https://img.shields.io/badge/->_10_mm-229FDD?style=flat-square) > 10 mm |
+| 6 | Lemgo KA | **13.1 mm** | 2026-12-08 21:00 | ![> 10 mm](https://img.shields.io/badge/->_10_mm-229FDD?style=flat-square) > 10 mm |
+| 7 | Lippspringe, Bad KA | **12.9 mm** | 2026-12-08 20:00 | ![> 10 mm](https://img.shields.io/badge/->_10_mm-229FDD?style=flat-square) > 10 mm |
+| 8 | Lichtenau | **12.3 mm** | 2026-12-08 20:00 | ![> 10 mm](https://img.shields.io/badge/->_10_mm-229FDD?style=flat-square) > 10 mm |
+| 9 | Kalletal-Niedermeien | **11.9 mm** | 2026-12-08 20:00 | ![> 10 mm](https://img.shields.io/badge/->_10_mm-229FDD?style=flat-square) > 10 mm |
+| 10 | Paderborn-Kernstadt RUEB | **11.9 mm** | 2026-12-08 20:00 | ![> 10 mm](https://img.shields.io/badge/->_10_mm-229FDD?style=flat-square) > 10 mm |
 <!-- TOP10_END -->
 
 ---
