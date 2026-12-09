@@ -3,7 +3,7 @@
 Stündlich aktualisierte Auswertung der **24h-Niederschlagssummen** aller Messstationen des
 [Hochwasserportals NRW](https://www.hochwasserportal.nrw/webpublic/index.html#/overview/Niederschlag).
 
-> Letzter Update: <!-- LAST_UPDATE --> _2026-12-08 20:12 UTC_
+> Letzter Update: <!-- LAST_UPDATE --> _2026-12-09 23:18 UTC_
 
 ---
 
@@ -12,16 +12,16 @@ Stündlich aktualisierte Auswertung der **24h-Niederschlagssummen** aller Messst
 <!-- TOP10_START -->
 | # | Station | Summe 24 h | Letzter Wert | Stufe |
 |---|---------|:----------:|:------------:|-------|
-| 1 | Schlangen-Oesterholz WW | **17.7 mm** | 2026-12-08 21:00 | ![> 15 mm](https://img.shields.io/badge/->_15_mm-0721F0?style=flat-square) > 15 mm |
-| 2 | Rinteln-Goldbeck HB | **15.2 mm** | 2026-12-08 21:00 | ![> 15 mm](https://img.shields.io/badge/->_15_mm-0721F0?style=flat-square) > 15 mm |
-| 3 | Augustdorf KA | **14.2 mm** | 2026-12-08 20:00 | ![> 10 mm](https://img.shields.io/badge/->_10_mm-229FDD?style=flat-square) > 10 mm |
-| 4 | Detmold KA | **13.6 mm** | 2026-12-08 21:00 | ![> 10 mm](https://img.shields.io/badge/->_10_mm-229FDD?style=flat-square) > 10 mm |
-| 5 | Porta Westfalica-Holzhausen RÜB | **13.5 mm** | 2026-12-08 21:00 | ![> 10 mm](https://img.shields.io/badge/->_10_mm-229FDD?style=flat-square) > 10 mm |
-| 6 | Lemgo KA | **13.1 mm** | 2026-12-08 21:00 | ![> 10 mm](https://img.shields.io/badge/->_10_mm-229FDD?style=flat-square) > 10 mm |
-| 7 | Lippspringe, Bad KA | **12.9 mm** | 2026-12-08 20:00 | ![> 10 mm](https://img.shields.io/badge/->_10_mm-229FDD?style=flat-square) > 10 mm |
-| 8 | Lichtenau | **12.3 mm** | 2026-12-08 20:00 | ![> 10 mm](https://img.shields.io/badge/->_10_mm-229FDD?style=flat-square) > 10 mm |
-| 9 | Kalletal-Niedermeien | **11.9 mm** | 2026-12-08 20:00 | ![> 10 mm](https://img.shields.io/badge/->_10_mm-229FDD?style=flat-square) > 10 mm |
-| 10 | Paderborn-Kernstadt RUEB | **11.9 mm** | 2026-12-08 20:00 | ![> 10 mm](https://img.shields.io/badge/->_10_mm-229FDD?style=flat-square) > 10 mm |
+| 1 | Horn, Bad-Meinberg-Feldrom WW | **24.2 mm** | 2026-12-10 00:00 | ![> 15 mm](https://img.shields.io/badge/->_15_mm-0721F0?style=flat-square) > 15 mm |
+| 2 | Kürten-Sülze KA | **21.3 mm** | 2026-12-10 00:00 | ![> 15 mm](https://img.shields.io/badge/->_15_mm-0721F0?style=flat-square) > 15 mm |
+| 3 | Solingen-Wald | **20.7 mm** | 2026-12-10 00:00 | ![> 15 mm](https://img.shields.io/badge/->_15_mm-0721F0?style=flat-square) > 15 mm |
+| 4 | Kürten-Rothe Furth | **19.8 mm** | 2026-12-10 00:00 | ![> 15 mm](https://img.shields.io/badge/->_15_mm-0721F0?style=flat-square) > 15 mm |
+| 5 | Waldbröl-Brenzingen KA | **18.4 mm** | 2026-12-10 00:00 | ![> 15 mm](https://img.shields.io/badge/->_15_mm-0721F0?style=flat-square) > 15 mm |
+| 6 | Schlangen-Oesterholz WW | **18.4 mm** | 2026-12-09 23:00 | ![> 15 mm](https://img.shields.io/badge/->_15_mm-0721F0?style=flat-square) > 15 mm |
+| 7 | Nümbrecht-Homburg-Bröl KA | **18.3 mm** | 2026-12-10 00:00 | ![> 15 mm](https://img.shields.io/badge/->_15_mm-0721F0?style=flat-square) > 15 mm |
+| 8 | Altenbeken-Buke WW | **18.2 mm** | 2026-12-10 00:00 | ![> 15 mm](https://img.shields.io/badge/->_15_mm-0721F0?style=flat-square) > 15 mm |
+| 9 | Mettmann Bauhof | **17.6 mm** | 2026-12-10 00:00 | ![> 15 mm](https://img.shields.io/badge/->_15_mm-0721F0?style=flat-square) > 15 mm |
+| 10 | Rösrath-Lehmbach KA | **17.4 mm** | 2026-12-10 00:00 | ![> 15 mm](https://img.shields.io/badge/->_15_mm-0721F0?style=flat-square) > 15 mm |
 <!-- TOP10_END -->
 
 ---
