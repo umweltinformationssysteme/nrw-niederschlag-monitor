@@ -3,7 +3,7 @@
 Stündlich aktualisierte Auswertung der **24h-Niederschlagssummen** aller Messstationen des
 [Hochwasserportals NRW](https://www.hochwasserportal.nrw/webpublic/index.html#/overview/Niederschlag).
 
-> Letzter Update: <!-- LAST_UPDATE --> _2026-12-12 01:21 UTC_
+> Letzter Update: <!-- LAST_UPDATE --> _2026-12-12 23:55 UTC_
 
 ---
 
@@ -12,16 +12,16 @@ Stündlich aktualisierte Auswertung der **24h-Niederschlagssummen** aller Messst
 <!-- TOP10_START -->
 | # | Station | Summe 24 h | Letzter Wert | Stufe |
 |---|---------|:----------:|:------------:|-------|
-| 1 | Medebach-Küstelberg | **15.1 mm** | 2026-12-12 02:00 | ![> 15 mm](https://img.shields.io/badge/->_15_mm-0721F0?style=flat-square) > 15 mm |
-| 2 | Rüthen KA | **13.8 mm** | 2026-12-12 02:00 | ![> 10 mm](https://img.shields.io/badge/->_10_mm-229FDD?style=flat-square) > 10 mm |
-| 3 | Brilon-Esshoff KA | **13.6 mm** | 2026-12-12 02:00 | ![> 10 mm](https://img.shields.io/badge/->_10_mm-229FDD?style=flat-square) > 10 mm |
-| 4 | Medebach-Medelon | **11.7 mm** | 2026-12-12 01:00 | ![> 10 mm](https://img.shields.io/badge/->_10_mm-229FDD?style=flat-square) > 10 mm |
-| 5 | Medebach-Hooren | **11.5 mm** | 2026-12-12 02:00 | ![> 10 mm](https://img.shields.io/badge/->_10_mm-229FDD?style=flat-square) > 10 mm |
-| 6 | Olsberg-Bruchhausen HB | **11.4 mm** | 2026-12-12 02:00 | ![> 10 mm](https://img.shields.io/badge/->_10_mm-229FDD?style=flat-square) > 10 mm |
-| 7 | Hallenberg-Liesen | **10.6 mm** | 2026-12-12 02:00 | ![> 10 mm](https://img.shields.io/badge/->_10_mm-229FDD?style=flat-square) > 10 mm |
-| 8 | Brilon-Bauhof | **9.9 mm** | 2026-12-12 02:00 | ![> 5 mm](https://img.shields.io/badge/->_5_mm-1BDAD8?style=flat-square) > 5 mm |
-| 9 | Anröchte-Mellrich RÜB | **9.5 mm** | 2026-12-12 02:00 | ![> 5 mm](https://img.shields.io/badge/->_5_mm-1BDAD8?style=flat-square) > 5 mm |
-| 10 | Eslohe-Wenholthausen WW | **9.3 mm** | 2026-12-12 02:00 | ![> 5 mm](https://img.shields.io/badge/->_5_mm-1BDAD8?style=flat-square) > 5 mm |
+| 1 | Gummersbach-Piene-Lieberhausen HB | **4.5 mm** | 2026-12-13 00:00 | ![> 2 mm](https://img.shields.io/badge/->_2_mm-47C774?style=flat-square) > 2 mm |
+| 2 | Honnef, Bad-Rottbitze RRB | **4.3 mm** | 2026-12-13 00:00 | ![> 2 mm](https://img.shields.io/badge/->_2_mm-47C774?style=flat-square) > 2 mm |
+| 3 | Drolshagen | **4.3 mm** | 2026-12-13 00:00 | ![> 2 mm](https://img.shields.io/badge/->_2_mm-47C774?style=flat-square) > 2 mm |
+| 4 | Hellenthal-Udenbreth | **4.2 mm** | 2026-12-13 00:00 | ![> 2 mm](https://img.shields.io/badge/->_2_mm-47C774?style=flat-square) > 2 mm |
+| 5 | Drolshagen-Brachtpe HB | **4.1 mm** | 2026-12-13 00:00 | ![> 2 mm](https://img.shields.io/badge/->_2_mm-47C774?style=flat-square) > 2 mm |
+| 6 | Meschede-Enster-Knick | **4.0 mm** | 2026-12-13 00:00 | ![> 2 mm](https://img.shields.io/badge/->_2_mm-47C774?style=flat-square) > 2 mm |
+| 7 | Brilon-Bauhof | **4.0 mm** | 2026-12-13 00:00 | ![> 2 mm](https://img.shields.io/badge/->_2_mm-47C774?style=flat-square) > 2 mm |
+| 8 | Aue | **3.9 mm** | 2026-12-13 00:00 | ![> 2 mm](https://img.shields.io/badge/->_2_mm-47C774?style=flat-square) > 2 mm |
+| 9 | Waldbröl-Brenzingen KA | **3.9 mm** | 2026-12-13 00:00 | ![> 2 mm](https://img.shields.io/badge/->_2_mm-47C774?style=flat-square) > 2 mm |
+| 10 | Netphen-Helgersdorf HB | **3.9 mm** | 2026-12-13 00:00 | ![> 2 mm](https://img.shields.io/badge/->_2_mm-47C774?style=flat-square) > 2 mm |
 <!-- TOP10_END -->
 
 ---
