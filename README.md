@@ -3,7 +3,7 @@
 Stündlich aktualisierte Auswertung der **24h-Niederschlagssummen** aller Messstationen des
 [Hochwasserportals NRW](https://www.hochwasserportal.nrw/webpublic/index.html#/overview/Niederschlag).
 
-> Letzter Update: <!-- LAST_UPDATE --> _2026-12-12 23:55 UTC_
+> Letzter Update: <!-- LAST_UPDATE --> _2026-12-13 23:39 UTC_
 
 ---
 
@@ -12,16 +12,16 @@ Stündlich aktualisierte Auswertung der **24h-Niederschlagssummen** aller Messst
 <!-- TOP10_START -->
 | # | Station | Summe 24 h | Letzter Wert | Stufe |
 |---|---------|:----------:|:------------:|-------|
-| 1 | Gummersbach-Piene-Lieberhausen HB | **4.5 mm** | 2026-12-13 00:00 | ![> 2 mm](https://img.shields.io/badge/->_2_mm-47C774?style=flat-square) > 2 mm |
-| 2 | Honnef, Bad-Rottbitze RRB | **4.3 mm** | 2026-12-13 00:00 | ![> 2 mm](https://img.shields.io/badge/->_2_mm-47C774?style=flat-square) > 2 mm |
-| 3 | Drolshagen | **4.3 mm** | 2026-12-13 00:00 | ![> 2 mm](https://img.shields.io/badge/->_2_mm-47C774?style=flat-square) > 2 mm |
-| 4 | Hellenthal-Udenbreth | **4.2 mm** | 2026-12-13 00:00 | ![> 2 mm](https://img.shields.io/badge/->_2_mm-47C774?style=flat-square) > 2 mm |
-| 5 | Drolshagen-Brachtpe HB | **4.1 mm** | 2026-12-13 00:00 | ![> 2 mm](https://img.shields.io/badge/->_2_mm-47C774?style=flat-square) > 2 mm |
-| 6 | Meschede-Enster-Knick | **4.0 mm** | 2026-12-13 00:00 | ![> 2 mm](https://img.shields.io/badge/->_2_mm-47C774?style=flat-square) > 2 mm |
-| 7 | Brilon-Bauhof | **4.0 mm** | 2026-12-13 00:00 | ![> 2 mm](https://img.shields.io/badge/->_2_mm-47C774?style=flat-square) > 2 mm |
-| 8 | Aue | **3.9 mm** | 2026-12-13 00:00 | ![> 2 mm](https://img.shields.io/badge/->_2_mm-47C774?style=flat-square) > 2 mm |
-| 9 | Waldbröl-Brenzingen KA | **3.9 mm** | 2026-12-13 00:00 | ![> 2 mm](https://img.shields.io/badge/->_2_mm-47C774?style=flat-square) > 2 mm |
-| 10 | Netphen-Helgersdorf HB | **3.9 mm** | 2026-12-13 00:00 | ![> 2 mm](https://img.shields.io/badge/->_2_mm-47C774?style=flat-square) > 2 mm |
+| 1 | Lügde-Mischeid HB | **28.7 mm** | 2026-12-14 00:00 | ![> 25 mm](https://img.shields.io/badge/->_25_mm-8D39C3?style=flat-square) > 25 mm |
+| 2 | Schieder-Schwalenberg | **27.5 mm** | 2026-12-14 00:00 | ![> 25 mm](https://img.shields.io/badge/->_25_mm-8D39C3?style=flat-square) > 25 mm |
+| 3 | Kalletal-Niedermeien | **27.5 mm** | 2026-12-13 20:00 | ![nicht aktuelle Werte](https://img.shields.io/badge/-nicht_aktuelle_Werte-808080?style=flat-square) nicht aktuelle Werte |
+| 4 | Horn, Bad-Meinberg-Feldrom WW | **25.7 mm** | 2026-12-14 00:00 | ![> 25 mm](https://img.shields.io/badge/->_25_mm-8D39C3?style=flat-square) > 25 mm |
+| 5 | Barntrup KA | **24.2 mm** | 2026-12-14 00:00 | ![> 15 mm](https://img.shields.io/badge/->_15_mm-0721F0?style=flat-square) > 15 mm |
+| 6 | Kalletal-Brosen HB | **22.0 mm** | 2026-12-14 00:00 | ![> 15 mm](https://img.shields.io/badge/->_15_mm-0721F0?style=flat-square) > 15 mm |
+| 7 | Rinteln-Goldbeck HB | **19.8 mm** | 2026-12-14 00:00 | ![> 15 mm](https://img.shields.io/badge/->_15_mm-0721F0?style=flat-square) > 15 mm |
+| 8 | Rödinghausen-Schwenningdorf RBF | **19.6 mm** | 2026-12-14 00:00 | ![> 15 mm](https://img.shields.io/badge/->_15_mm-0721F0?style=flat-square) > 15 mm |
+| 9 | Steinheim-Vinsebeck | **19.2 mm** | 2026-12-14 00:00 | ![> 15 mm](https://img.shields.io/badge/->_15_mm-0721F0?style=flat-square) > 15 mm |
+| 10 | Bünde-Spradow KA | **18.9 mm** | 2026-12-14 00:00 | ![> 15 mm](https://img.shields.io/badge/->_15_mm-0721F0?style=flat-square) > 15 mm |
 <!-- TOP10_END -->
 
 ---
