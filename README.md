@@ -3,7 +3,7 @@
 Stündlich aktualisierte Auswertung der **24h-Niederschlagssummen** aller Messstationen des
 [Hochwasserportals NRW](https://www.hochwasserportal.nrw/webpublic/index.html#/overview/Niederschlag).
 
-> Letzter Update: <!-- LAST_UPDATE --> _2026-12-15 04:51 UTC_
+> Letzter Update: <!-- LAST_UPDATE --> _2026-12-16 03:37 UTC_
 
 ---
 
@@ -12,16 +12,16 @@ Stündlich aktualisierte Auswertung der **24h-Niederschlagssummen** aller Messst
 <!-- TOP10_START -->
 | # | Station | Summe 24 h | Letzter Wert | Stufe |
 |---|---------|:----------:|:------------:|-------|
-| 1 | Horn, Bad-Meinberg-Feldrom WW | **25.2 mm** | 2026-12-15 05:00 | ![> 25 mm](https://img.shields.io/badge/->_25_mm-8D39C3?style=flat-square) > 25 mm |
-| 2 | Schlangen-Oesterholz WW | **22.6 mm** | 2026-12-15 05:00 | ![> 15 mm](https://img.shields.io/badge/->_15_mm-0721F0?style=flat-square) > 15 mm |
-| 3 | Altenbeken-Buke WW | **18.6 mm** | 2026-12-15 05:00 | ![> 15 mm](https://img.shields.io/badge/->_15_mm-0721F0?style=flat-square) > 15 mm |
-| 4 | Augustdorf KA | **16.0 mm** | 2026-12-15 05:00 | ![> 15 mm](https://img.shields.io/badge/->_15_mm-0721F0?style=flat-square) > 15 mm |
-| 5 | Lichtenau | **15.3 mm** | 2026-12-15 05:00 | ![> 15 mm](https://img.shields.io/badge/->_15_mm-0721F0?style=flat-square) > 15 mm |
-| 6 | Kalletal-Niedermeien | **15.2 mm** | 2026-12-15 05:00 | ![> 15 mm](https://img.shields.io/badge/->_15_mm-0721F0?style=flat-square) > 15 mm |
-| 7 | Beverungen-Drenke PW | **13.6 mm** | 2026-12-15 05:00 | ![> 10 mm](https://img.shields.io/badge/->_10_mm-229FDD?style=flat-square) > 10 mm |
-| 8 | Bielefeld-Brackwede WW | **13.6 mm** | 2026-12-15 05:00 | ![> 10 mm](https://img.shields.io/badge/->_10_mm-229FDD?style=flat-square) > 10 mm |
-| 9 | Kalletal-Brosen HB | **13.3 mm** | 2026-12-15 05:00 | ![> 10 mm](https://img.shields.io/badge/->_10_mm-229FDD?style=flat-square) > 10 mm |
-| 10 | Oerlinghausen KA | **13.2 mm** | 2026-12-15 05:00 | ![> 10 mm](https://img.shields.io/badge/->_10_mm-229FDD?style=flat-square) > 10 mm |
+| 1 | Medebach-Hooren | **200.1 mm** | 2026-12-16 04:00 | ![> 100 mm](https://img.shields.io/badge/->_100_mm-4D090D?style=flat-square) > 100 mm |
+| 2 | Hagen-Wehringhausen | **42.6 mm** | 2026-12-16 04:00 | ![> 40 mm](https://img.shields.io/badge/->_40_mm-CF3ACE?style=flat-square) > 40 mm |
+| 3 | Horn, Bad-Meinberg-Feldrom WW | **3.4 mm** | 2026-12-16 04:00 | ![> 2 mm](https://img.shields.io/badge/->_2_mm-47C774?style=flat-square) > 2 mm |
+| 4 | Schlangen-Oesterholz WW | **3.2 mm** | 2026-12-16 04:00 | ![> 2 mm](https://img.shields.io/badge/->_2_mm-47C774?style=flat-square) > 2 mm |
+| 5 | Altenbeken-Buke WW | **3.2 mm** | 2026-12-16 04:00 | ![> 2 mm](https://img.shields.io/badge/->_2_mm-47C774?style=flat-square) > 2 mm |
+| 6 | Lichtenau | **2.8 mm** | 2026-12-16 04:00 | ![> 2 mm](https://img.shields.io/badge/->_2_mm-47C774?style=flat-square) > 2 mm |
+| 7 | Oerlinghausen KA | **2.6 mm** | 2026-12-16 04:00 | ![> 2 mm](https://img.shields.io/badge/->_2_mm-47C774?style=flat-square) > 2 mm |
+| 8 | Lichtenau-Kleinenberg | **2.6 mm** | 2026-12-15 22:00 | ![nicht aktuelle Werte](https://img.shields.io/badge/-nicht_aktuelle_Werte-808080?style=flat-square) nicht aktuelle Werte |
+| 9 | Augustdorf KA | **2.4 mm** | 2026-12-16 04:00 | ![> 2 mm](https://img.shields.io/badge/->_2_mm-47C774?style=flat-square) > 2 mm |
+| 10 | Spenge-Bardüttingdorf | **2.4 mm** | 2026-12-16 04:00 | ![> 2 mm](https://img.shields.io/badge/->_2_mm-47C774?style=flat-square) > 2 mm |
 <!-- TOP10_END -->
 
 ---
