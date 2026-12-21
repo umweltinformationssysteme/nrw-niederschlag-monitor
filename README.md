@@ -3,7 +3,7 @@
 Stündlich aktualisierte Auswertung der **24h-Niederschlagssummen** aller Messstationen des
 [Hochwasserportals NRW](https://www.hochwasserportal.nrw/webpublic/index.html#/overview/Niederschlag).
 
-> Letzter Update: <!-- LAST_UPDATE --> _2026-12-20 14:15 UTC_
+> Letzter Update: <!-- LAST_UPDATE --> _2026-12-21 17:46 UTC_
 
 ---
 
@@ -12,16 +12,16 @@ Stündlich aktualisierte Auswertung der **24h-Niederschlagssummen** aller Messst
 <!-- TOP10_START -->
 | # | Station | Summe 24 h | Letzter Wert | Stufe |
 |---|---------|:----------:|:------------:|-------|
-| 1 | Freudenberg-Schlagsberg HB | **7.8 mm** | 2026-12-20 15:00 | ![> 5 mm](https://img.shields.io/badge/->_5_mm-1BDAD8?style=flat-square) > 5 mm |
-| 2 | Sundern-Meinkenbracht HB | **4.9 mm** | 2026-12-20 15:00 | ![> 2 mm](https://img.shields.io/badge/->_2_mm-47C774?style=flat-square) > 2 mm |
-| 3 | Sundern-Röhrenspring HB | **3.1 mm** | 2026-12-20 15:00 | ![> 2 mm](https://img.shields.io/badge/->_2_mm-47C774?style=flat-square) > 2 mm |
-| 4 | Marienmünster-Vörden KA | **3.0 mm** | 2026-12-20 15:00 | ![> 2 mm](https://img.shields.io/badge/->_2_mm-47C774?style=flat-square) > 2 mm |
-| 5 | Hallenberg-Liesen | **2.9 mm** | 2026-12-20 15:00 | ![> 2 mm](https://img.shields.io/badge/->_2_mm-47C774?style=flat-square) > 2 mm |
-| 6 | Olpe-Thieringhausen HB | **2.8 mm** | 2026-12-20 15:00 | ![> 2 mm](https://img.shields.io/badge/->_2_mm-47C774?style=flat-square) > 2 mm |
-| 7 | Lennestadt-Elspetal | **2.5 mm** | 2026-12-20 15:00 | ![> 2 mm](https://img.shields.io/badge/->_2_mm-47C774?style=flat-square) > 2 mm |
-| 8 | Eslohe-Wenholthausen WW | **2.4 mm** | 2026-12-20 15:00 | ![> 2 mm](https://img.shields.io/badge/->_2_mm-47C774?style=flat-square) > 2 mm |
-| 9 | Medebach-Medelon | **2.3 mm** | 2026-12-20 01:00 | ![nicht aktuelle Werte](https://img.shields.io/badge/-nicht_aktuelle_Werte-808080?style=flat-square) nicht aktuelle Werte |
-| 10 | Herscheid Oestertalsperre Ebbetal | **2.3 mm** | 2026-12-20 15:00 | ![> 2 mm](https://img.shields.io/badge/->_2_mm-47C774?style=flat-square) > 2 mm |
+| 1 | Jülich-Pattern RÜB | **6.3 mm** | 2026-12-21 12:00 | ![nicht aktuelle Werte](https://img.shields.io/badge/-nicht_aktuelle_Werte-808080?style=flat-square) nicht aktuelle Werte |
+| 2 | Erkelenz-Hetzerath RÜB | **3.9 mm** | 2026-12-21 18:00 | ![> 2 mm](https://img.shields.io/badge/->_2_mm-47C774?style=flat-square) > 2 mm |
+| 3 | Nachrodt-Wiblingwerde-Lohagen | **3.8 mm** | 2026-12-21 18:00 | ![> 2 mm](https://img.shields.io/badge/->_2_mm-47C774?style=flat-square) > 2 mm |
+| 4 | Iserlohn-Kesbern | **3.6 mm** | 2026-12-21 18:00 | ![> 2 mm](https://img.shields.io/badge/->_2_mm-47C774?style=flat-square) > 2 mm |
+| 5 | Jülich-Güsten KA | **3.6 mm** | 2026-12-21 18:00 | ![> 2 mm](https://img.shields.io/badge/->_2_mm-47C774?style=flat-square) > 2 mm |
+| 6 | Aachen-Kornelimünster RÜB | **2.9 mm** | 2026-12-21 18:00 | ![> 2 mm](https://img.shields.io/badge/->_2_mm-47C774?style=flat-square) > 2 mm |
+| 7 | Halver-Hagebüchen | **2.5 mm** | 2026-12-21 18:00 | ![> 2 mm](https://img.shields.io/badge/->_2_mm-47C774?style=flat-square) > 2 mm |
+| 8 | Kalletal-Niedermeien | **2.5 mm** | 2026-12-21 18:00 | ![> 2 mm](https://img.shields.io/badge/->_2_mm-47C774?style=flat-square) > 2 mm |
+| 9 | Hilchenbach-Vormwald HB | **2.4 mm** | 2026-12-21 18:00 | ![> 2 mm](https://img.shields.io/badge/->_2_mm-47C774?style=flat-square) > 2 mm |
+| 10 | Kürten-Sülze KA | **2.4 mm** | 2026-12-21 18:00 | ![> 2 mm](https://img.shields.io/badge/->_2_mm-47C774?style=flat-square) > 2 mm |
 <!-- TOP10_END -->
 
 ---
