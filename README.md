@@ -3,7 +3,7 @@
 Stündlich aktualisierte Auswertung der **24h-Niederschlagssummen** aller Messstationen des
 [Hochwasserportals NRW](https://www.hochwasserportal.nrw/webpublic/index.html#/overview/Niederschlag).
 
-> Letzter Update: <!-- LAST_UPDATE --> _2026-12-21 17:46 UTC_
+> Letzter Update: <!-- LAST_UPDATE --> _2026-12-22 15:43 UTC_
 
 ---
 
@@ -12,16 +12,16 @@ Stündlich aktualisierte Auswertung der **24h-Niederschlagssummen** aller Messst
 <!-- TOP10_START -->
 | # | Station | Summe 24 h | Letzter Wert | Stufe |
 |---|---------|:----------:|:------------:|-------|
-| 1 | Jülich-Pattern RÜB | **6.3 mm** | 2026-12-21 12:00 | ![nicht aktuelle Werte](https://img.shields.io/badge/-nicht_aktuelle_Werte-808080?style=flat-square) nicht aktuelle Werte |
-| 2 | Erkelenz-Hetzerath RÜB | **3.9 mm** | 2026-12-21 18:00 | ![> 2 mm](https://img.shields.io/badge/->_2_mm-47C774?style=flat-square) > 2 mm |
-| 3 | Nachrodt-Wiblingwerde-Lohagen | **3.8 mm** | 2026-12-21 18:00 | ![> 2 mm](https://img.shields.io/badge/->_2_mm-47C774?style=flat-square) > 2 mm |
-| 4 | Iserlohn-Kesbern | **3.6 mm** | 2026-12-21 18:00 | ![> 2 mm](https://img.shields.io/badge/->_2_mm-47C774?style=flat-square) > 2 mm |
-| 5 | Jülich-Güsten KA | **3.6 mm** | 2026-12-21 18:00 | ![> 2 mm](https://img.shields.io/badge/->_2_mm-47C774?style=flat-square) > 2 mm |
-| 6 | Aachen-Kornelimünster RÜB | **2.9 mm** | 2026-12-21 18:00 | ![> 2 mm](https://img.shields.io/badge/->_2_mm-47C774?style=flat-square) > 2 mm |
-| 7 | Halver-Hagebüchen | **2.5 mm** | 2026-12-21 18:00 | ![> 2 mm](https://img.shields.io/badge/->_2_mm-47C774?style=flat-square) > 2 mm |
-| 8 | Kalletal-Niedermeien | **2.5 mm** | 2026-12-21 18:00 | ![> 2 mm](https://img.shields.io/badge/->_2_mm-47C774?style=flat-square) > 2 mm |
-| 9 | Hilchenbach-Vormwald HB | **2.4 mm** | 2026-12-21 18:00 | ![> 2 mm](https://img.shields.io/badge/->_2_mm-47C774?style=flat-square) > 2 mm |
-| 10 | Kürten-Sülze KA | **2.4 mm** | 2026-12-21 18:00 | ![> 2 mm](https://img.shields.io/badge/->_2_mm-47C774?style=flat-square) > 2 mm |
+| 1 | Wuppertal-Nächstebreck | **2.1 mm** | 2026-12-22 16:00 | ![> 2 mm](https://img.shields.io/badge/->_2_mm-47C774?style=flat-square) > 2 mm |
+| 2 | Kranenburg Kreuzfurth | **1.9 mm** | 2026-12-22 16:00 | ![> 1 mm](https://img.shields.io/badge/->_1_mm-9CD433?style=flat-square) > 1 mm |
+| 3 | Sprockhövel-Flockenhaus PW | **1.9 mm** | 2026-12-22 16:00 | ![> 1 mm](https://img.shields.io/badge/->_1_mm-9CD433?style=flat-square) > 1 mm |
+| 4 | Solingen-Wald | **1.9 mm** | 2026-12-22 16:00 | ![> 1 mm](https://img.shields.io/badge/->_1_mm-9CD433?style=flat-square) > 1 mm |
+| 5 | Velbert-Langenberg Sender | **1.9 mm** | 2026-12-22 16:00 | ![> 1 mm](https://img.shields.io/badge/->_1_mm-9CD433?style=flat-square) > 1 mm |
+| 6 | Finnentrop-Rönkhausen | **1.9 mm** | 2026-12-22 16:00 | ![> 1 mm](https://img.shields.io/badge/->_1_mm-9CD433?style=flat-square) > 1 mm |
+| 7 | Finnentrop-Rönkhausen 2 | **1.6 mm** | 2026-12-22 16:00 | ![> 1 mm](https://img.shields.io/badge/->_1_mm-9CD433?style=flat-square) > 1 mm |
+| 8 | Borken KA | **1.6 mm** | 2026-12-22 16:00 | ![> 1 mm](https://img.shields.io/badge/->_1_mm-9CD433?style=flat-square) > 1 mm |
+| 9 | Sundern-Röhrenspring HB | **1.5 mm** | 2026-12-22 16:00 | ![> 1 mm](https://img.shields.io/badge/->_1_mm-9CD433?style=flat-square) > 1 mm |
+| 10 | Mettmann Bauhof | **1.5 mm** | 2026-12-22 16:00 | ![> 1 mm](https://img.shields.io/badge/->_1_mm-9CD433?style=flat-square) > 1 mm |
 <!-- TOP10_END -->
 
 ---
